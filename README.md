@@ -1,0 +1,2 @@
+# qt_like_filezilla
+这是一个使用qt开发的模仿filezilla的文件传输工具。
